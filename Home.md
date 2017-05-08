@@ -1,7 +1,7 @@
 Welcome to the wyb-plugin wiki!
 # chrome辅助插件
 ## JIRA小工具
-下载地址：https://github.com/jintianfan/packages/blob/master/jira-plugin-1.0.1.zip
+下载地址：https://github.com/jintianfan/packages/blob/master/jira-plugin-1.0.1.zip?raw=true
 安装方法：
 第一步：打开chrome扩展程序  chrome://extensions/
 ![](https://raw.githubusercontent.com/jintianfan/packages/master/step1.jpg)
