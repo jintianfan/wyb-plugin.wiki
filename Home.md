@@ -6,6 +6,6 @@ Welcome to the wyb-plugin wiki!
 第一步：打开chrome扩展程序  chrome://extensions/
 ![](https://raw.githubusercontent.com/jintianfan/packages/master/step1.jpg)
 第二部：把安装包解压缩后的文件夹拖入chrome
-https://raw.githubusercontent.com/jintianfan/packages/master/step2.jpg
+![](https://raw.githubusercontent.com/jintianfan/packages/master/step2.jpg)
 第三步：打开JIRA主页： 
 
