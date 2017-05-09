@@ -5,7 +5,8 @@ Welcome to the wyb-plugin wiki!
 安装方法：
 第一步：打开chrome扩展程序  chrome://extensions/
 ![](https://raw.githubusercontent.com/jintianfan/packages/master/step1.jpg)
-第二部：把安装包解压缩后的文件夹拖入chrome
+第二部：把安装包解压缩后的文件夹jira-plugin拖入chrome
 ![](https://raw.githubusercontent.com/jintianfan/packages/master/step2.jpg)
 第三步：打开JIRA主页： 
-
+第四步：使用插件获取当前发布任务
+![](https://raw.githubusercontent.com/jintianfan/packages/master/step3.png)
